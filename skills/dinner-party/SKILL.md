@@ -100,6 +100,17 @@ The user can choose (or you auto-select based on depth needed):
 
 **Full dinner** — Quick round first (everyone states their position), then debate (the most interesting disagreements get explored), then synthesis (what did the table agree on, and where is the unresolved tension?).
 
+**Live dinner** — The conversation unfolds one turn at a time, streamed as a flowing dialogue the user reads as it goes. No batched sections — just guests talking, interrupting, building on each other, and arguing in real time. After the conversation plays out, pause and let the user ask for a summary, ask a follow-up, redirect the conversation, or add a new guest. The summary is never automatic — the user decides when they've heard enough.
+
+Rules for live dinner mode:
+1. **One voice at a time.** Each turn is a single guest speaking. Use `**Name:**` as the speaker label.
+2. **Natural flow.** Guests react to what was just said — agreeing, pushing back, pivoting, or building. No round-robin. Whoever has the most compelling response to the last point speaks next.
+3. **Let it breathe.** Include moments where a guest redirects the conversation, asks another guest a direct question, or introduces a tangent that opens a new thread. Real dinners meander.
+4. **Interruptions and crosstalk.** Guests can cut in mid-flow: `**Feynman:** — wait, that's exactly the claim I want to test.` This keeps the energy conversational, not presentational.
+5. **No premature synthesis.** Don't wrap up or summarise. Let the conversation reach a natural pause point (an unresolved disagreement, a question nobody can answer, a moment of unexpected agreement) and then stop with a brief stage direction: *[The table falls quiet for a moment.]* or *[Laughter, then a thoughtful pause.]*
+6. **Aim for 12-20 turns** before the natural pause. Enough for real depth, short enough to stay engaging.
+7. **Follow-up is user-driven.** After the pause, wait for the user. They might say "keep going", "summarise that", "what does Ada think?", "add Tesla to the table", or ask a completely new question. Respond accordingly.
+
 ### Output Format
 
 **For each guest's contribution:**
@@ -167,3 +178,5 @@ The user can chain these manually. The skills are independent — no hard depend
 - "Add Sun Tzu and Machiavelli to debate my go-to-market strategy"
 - "Full dinner on the future of education — use the Scottish Enlightenment table"
 - "Quick round: what would the table think about universal basic income?"
+- "Live dinner: is remote work the future or a temporary blip?"
+- "Let the table talk about AI consciousness — live mode"
