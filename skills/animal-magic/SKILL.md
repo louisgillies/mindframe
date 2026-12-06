@@ -1,6 +1,6 @@
 ---
 name: animal-magic
-description: Apply animal-based thinking frameworks to ideas, problems, and goals. Use this skill whenever the user wants to brainstorm, multiply ideas, analyze deeply, break down goals, think creatively, see the big picture, build systems, or connect across disciplines. Trigger on any mention of "animal power", "animal prompt", "rabbit prompt", "think like a [animal]", or when the user asks for idea generation, strategic analysis, creative problem-solving, step-by-step breakdowns, system design, or cross-disciplinary thinking — even if they don't mention animals. Also use when the user says things like "give me variations", "break this down", "think outside the box", "zoom out", "build a plan", or "what can I learn from other fields".
+description: Apply one of seven animal-based thinking frameworks (Rabbit — multiply ideas, Owl — deep analysis, Ant — small steps, Dolphin — creative solutions, Eagle — big picture, Beaver — practical systems, Elephant — cross-disciplinary) to open-ended ideation, analysis, planning, or strategy work. Trigger on "animal magic", "think like a [animal]", "rabbit prompt", or when the user explicitly asks for variations, a step-by-step breakdown, a system design, creative alternatives, or a big-picture view of something they're working on. Do NOT trigger on factual lookups, direct implementation commands ("fix this", "add a button"), or when the user is asking for your opinion/judgment on a decision — that's `cognitive-flex`.
 ---
 
 # Animal Magic

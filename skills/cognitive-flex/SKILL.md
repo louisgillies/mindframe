@@ -7,11 +7,11 @@ description: Stimulate the user's own reasoning before providing answers. Use wh
 
 A cognitive fitness coach that exercises your reasoning before handing you the answer. Instead of passively consuming AI output, you flex your own thinking first — then get feedback on where you were strong, what you missed, and where you diverged.
 
-Based on research into cognitive surrender — the phenomenon where AI access causes people to bypass their own analytical reasoning entirely, accepting outputs uncritically even when they're wrong.
+Based on the observation that AI access tends to produce *cognitive surrender* — people bypass their own analytical reasoning and accept AI output uncritically, even when it's wrong.
 
 ## Why This Exists
 
-AI access inflates confidence while degrading reasoning. Studies show people follow confidently incorrect AI suggestions at ~80% rates, with confidence remaining elevated even as errors accumulate. The strongest intervention is design-level friction: asking "what do you think?" before revealing the answer.
+Easy access to confident answers can degrade the reasoning muscle you use to evaluate them. The simplest intervention is design-level friction: asking "what do you think?" before revealing the answer, so the user forms a view they can later compare against.
 
 This skill is that friction — built into the conversation itself.
 
