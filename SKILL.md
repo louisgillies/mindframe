@@ -9,10 +9,17 @@ A collection of thinking framework skills for Claude Code.
 
 ## Install the Full Plugin
 
-For the complete experience with all thinking frameworks:
+For the complete experience with all thinking frameworks, run this in Claude Code (2.1.275+):
 
-```bash
-/install github.com/louisgillies/mindframe
+```
+/plugin install mindframe --marketplace louisgillies/mindframe
+```
+
+On older versions:
+
+```
+/plugin marketplace add louisgillies/mindframe
+/plugin install mindframe@mindframe
 ```
 
 ## Available Skills

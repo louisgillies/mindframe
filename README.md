@@ -26,23 +26,39 @@ Thinking framework skills for Claude Code and other AI agents.
 
 ### Claude Code plugin (recommended)
 
+In Claude Code (version 2.1.275 or later), run:
+
 ```
-/install github.com/louisgillies/mindframe
+/plugin install mindframe --marketplace louisgillies/mindframe
 ```
 
-### npm
+On older Claude Code versions, use the two-step form:
 
-```bash
-npm install -g mindframe
 ```
+/plugin marketplace add louisgillies/mindframe
+/plugin install mindframe@mindframe
+```
+
+That installs all three skills (`animal-magic`, `cognitive-flex`, `dinner-party`).
 
 ### Manual
 
-Clone the repo and copy the skills into your Claude skills directory:
+Clone the repo and symlink each skill into your Claude Code skills directory so updates flow through on `git pull`:
 
 ```bash
 git clone https://github.com/louisgillies/mindframe.git
-cp -r mindframe/skills/* ~/.claude/skills/
+cd mindframe
+mkdir -p ~/.claude/skills
+for d in skills/*/; do
+  name=$(basename "$d")
+  target="$HOME/.claude/skills/$name"
+  if [ -e "$target" ] && [ ! -L "$target" ]; then
+    echo "Skipping $name: $target already exists and isn't a symlink. Remove it yourself if you want the Mindframe version."
+    continue
+  fi
+  ln -sfn "$PWD/$d" "$target"
+  echo "Linked $name"
+done
 ```
 
 ## Dinner Party Quick Reference
